@@ -4,6 +4,6 @@ A 20-second, 16:9 action sequence: in a ruined city at dusk, a man in a white T-
 
 | Folder | Contents |
 |---|---|
-| [blockouts/](blockouts/desc.md) | 3D blockout renders: the full sequence and one file per shot (19 shots) |
+| [blockouts/](blockouts/desc.md) | 3D blockout render of the full sequence (19 shots in one file) |
 | [images/](images/image_desc.md) | Per-shot reference images (not generated yet) |
 | [h3_out/](h3_out/desc.md) | MiniMax H3 video outputs made from the blockouts (not generated yet) |
